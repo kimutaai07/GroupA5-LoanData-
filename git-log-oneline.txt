@@ -1,0 +1,77 @@
+* 1985478 (HEAD -> main, origin/main, origin/HEAD) Final tweaks to report
+* 8b4fcb7 Final tweaks to report
+* 92d1c52 appended R code to final report
+* 2b5674f appended results esplained and limitations of study
+* 01ed816 Added useful information & reworded analysis of statistical test
+* 384daa2 updated scatter plot points, heading and histogram axis limit
+* f6ae191 modified scatterplot points size &reworded heading
+*   16ff5b3 correction of Histogram y axis from desnity to frequency
+|\  
+| * 6238ea4 updated 5.6 Github log final
+| *   9bd88f7 updated 5.6 Github log
+| |\  
+| * | 4e8062d updated Github log 5.6
+* | | ccfb67c correction of Histogram y axis from desnity to frequency
+| |/  
+|/|   
+* | 7e06133 Expanded Revised and Expanded Section 4.2 of the final report
+* | 9999833 Resolved merge conflict in A5.docx by choosing one version
+|\| 
+| * f9e1d76 updated 5.6 Github log & why the RQ is of interest 2.2
+* | 51fbb7d Reword null hypothesis section
+|/  
+*   e5ed957 added the null hypothesis rejection section based on p value
+|\  
+| * 9749ef0 updated 5.6 Github log
+| *   663330a Resolved conflict - kept remote version
+| |\  
+| * | 8267e18 Edited RQ 2.2
+* | | 1e8a86c added the null hypothesis rejection section based on p value
+| |/  
+|/|   
+* | bf4c29e Revised wording of null and alternative hypotheses (H0 and H1)
+* | 1c7c5e4 Added file level change statistics to git-log-with-stat.txt
+* | 1f6fb53 Created a visual version of the log to git-log-oneline.txt,
+* | 8f24879 Wrote full commit to gitlog.txt
+* | 2e8bccc Comment on Github Log Output - Significant Commit 1
+|/  
+* 5e8ffcb Added Team Members and IDs
+* cd9816e Added Title, Group Number and Dataset Number
+* 50484bb Changes
+* f03e1f2 RQ
+* e97fc57 Git IDS
+* 93a154e Teams Judgement
+* 3bc8072 Time management
+* d956499 Point of improvement
+* 5b14733 what went well
+* fe68d07 Research question
+* 4454527 updated Background research 3
+*   16ac06a updated presentation files
+|\  
+| * 5f904fc updated Background research 2
+| *   e96880d updated Background research
+| |\  
+| | *   aa97189 Indicated the use of synthic data for our dataset in the Research question
+| | |\  
+| | | * 054a087 Added Problem Statement and Research Motivation to Final Report
+| | * | 99f72dd Corrected the dependent variable in vis_and_analysis_student_demo_template
+| | |/  
+| | *   6d84094 Ammended the RQ in the research question presentation file
+| | |\  
+| | * | 9f97e43 Ammended the RQ in the research question presentation file
+| * | | 4f6dd65 updated Background research
+* | | | 65c0b7e modification to presentation files
+| |_|/  
+|/| |   
+* | | f3eaa12 Added R Script file for visualization and analysis
+* | | bcc5237 Added visaualization and analysis presentation file
+* | | 07a3ca0 Added graph visualizations
+|/ /  
+* / e8fa8c7 updated final report
+|/  
+* d8930b8 added research question presentation file
+* 1e6037e Added hypothesis statements to report file
+* 2f2ee37 Add research question
+* 54a1666 Added Final report template document
+* dbcd06e Add files via upload
+* b6b1928 Initial commit
